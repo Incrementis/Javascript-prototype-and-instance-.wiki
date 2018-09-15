@@ -6,4 +6,8 @@
 [NEXT PROJECT  :arrow_forward: ](#)
 ***
 
+Javascript gives the option to inherit [properties and methods](https://en.wikipedia.org/wiki/Property_(programming)) by prototype.
+
+ 
+
 STILL IN WORK!
