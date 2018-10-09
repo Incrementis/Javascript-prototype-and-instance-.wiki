@@ -13,18 +13,18 @@ A simple example follows:
 function myClass()
 {}
 
-//Now a property for "myParent" is defined 
+//Now a property for "myClass" is defined 
 //Name of property does not have to be "Property"
 myClass.prototype.Property = "House";
 
-//Now a method for "myParent" is defined
+//Now a method for "myClass" is defined
 //Name of method does not have to be "Method"
 myClass.prototype.Method = function()
 {
 	return "Blueprint for House";
 }
 
-//An instance of "myParent"
+//An instance of "myClass"
 var Child = new myClass();
 
 
@@ -45,7 +45,7 @@ For clarification an example follows:
 function myClass()
 {}
 
-//Now a property for "myParent" is defined
+//Now a property for "myClass" is defined
 myClass.prototype.Property = "House";
 
 
