@@ -13,10 +13,12 @@ A simple example follows:
 function myClass()
 {}
 
-//Now a property for "myParent" is defined - name of property does not have to be "Property"
+//Now a property for "myParent" is defined 
+//Name of property does not have to be "Property"
 myClass.prototype.Property = "House";
 
-//Now a method for "myParent" is defined - name of method does not have to be "Method"
+//Now a method for "myParent" is defined
+//Name of method does not have to be "Method"
 myClass.prototype.Method = function()
 {
 	return "Blueprint for House";
