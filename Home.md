@@ -8,6 +8,8 @@
 
 Javascript gives the option to inherit [properties and methods](https://en.wikipedia.org/wiki/Property_(programming)) by prototype.
 
- 
-
+|Code|Console|Grafic|
+|----|-------|------|
+|----|-------|------|
+|----|-------|------|
 STILL IN WORK!
