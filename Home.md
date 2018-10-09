@@ -67,6 +67,7 @@ console.log(ChildTwo.Property);
 🥇 TODO: Difference beetween this.Property - if needed!!
 
 ## Relations
+
 |Nr|Code|Console|Grafic|
 |:-|----|-------|-----:|
 |--|----|-------|------|
@@ -74,5 +75,7 @@ console.log(ChildTwo.Property);
 |--|----|-------|------|
 |--|----|-------|------|
 
+
+## Content
 
 STILL IN WORK!
