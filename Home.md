@@ -64,7 +64,7 @@ console.log(ChildOne.Property);
 console.log(ChildTwo.Property);
 ```
 
-🥇 TODO: Complete table - STILL IN WORK!
+🥇 TODO: Complete and revise table content - STILL IN WORK!
 
 
 
@@ -97,6 +97,20 @@ console.dir(myClass);
                 <td>STILL IN WORK! Placeholder!!! <img src="https://github.com/Incrementis/Javascript-prototype-and-instance-/blob/master/wiki_images/Figure1.png">
                 </td>
                 <td>STILL IN WORK! //----CONCLUSION: name from myClass is inherited, but as an own property</td>
+        </tr><tr>
+                <td><b>02</b></td>
+                <td><pre lang="javascript">
+myClass.prototype.name = "Arwen";
+
+console.log("------");
+
+console.log(ChildOne);
+console.dir(ChildOne);
+console.dir(myClass);
+                    </pre>  
+                <td>STILL IN WORK! Placeholder!!! <img src="https://github.com/Incrementis/Javascript-prototype-and-instance-/blob/master/wiki_images/Figure1.png">
+                </td>
+                <td>STILL IN WORK! //----CONCLUSION: Written within prototype while in example above written in constructor??!</td>
         </tr>
 </table>
 
