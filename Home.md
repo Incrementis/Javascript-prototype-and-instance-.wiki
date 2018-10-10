@@ -64,15 +64,49 @@ console.log(ChildOne.Property);
 console.log(ChildTwo.Property);
 ```
 
-🥇 TODO: Difference beetween this.Property - if needed!!
+🥇 TODO: Complete table - STILL IN WORK!
+
+
+
+
+<table>
+         <tr>
+                <th>Nr</th>
+                <th>Code</th>
+                <th>Console</th>
+                <th>Description</th>
+        </tr>
+        <tr>
+                <td><b>01</b></td>
+                <td><pre lang="javascript">
+function myClass()
+{
+    this.name = "Gandalf";
+}
+<br>
+<br>
+var ChildOne = new myClass();
+var ChildTwo = new myClass();
+<br>
+ChildTwo.name = "Bilbo";
+<br>
+console.log(ChildOne);
+console.dir(ChildOne);
+console.dir(myClass);
+                    </pre>  
+                <td>STILL IN WORK! Insert image</td>
+                <td>STILL IN WORK! //----CONCLUSION: name from myClass is inherited, but as an own property</td>
+        </tr>
+</table>
+
 
 ## Relations
 
 |Nr|Code|Console|Grafic|
 |:-|----|-------|-----:|
-|--|----|-------|------|
-|--|----|-------|------|
-|--|----|-------|------|
+|01|----|-------|------|
+|02|----|-------|------|
+|03|----|-------|------|
 |--|----|-------|------|
 
 
