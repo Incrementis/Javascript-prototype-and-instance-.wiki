@@ -94,7 +94,8 @@ console.log(ChildOne);
 console.dir(ChildOne);
 console.dir(myClass);
                     </pre>  
-                <td>STILL IN WORK! Insert image</td>
+                <td>STILL IN WORK! Placeholder!!! <img src="https://github.com/Incrementis/Javascript-prototype-and-instance-/blob/master/wiki_images/Figure1.png">
+                </td>
                 <td>STILL IN WORK! //----CONCLUSION: name from myClass is inherited, but as an own property</td>
         </tr>
 </table>
