@@ -84,7 +84,7 @@ function myClass()
     this.name = "Gandalf";
 }
 <br>
-//myClass.prototype.name = "Gandalf"
+//myClass.prototype.name = "Arwen"
 <br>
 var ChildOne = new myClass();
 var ChildTwo = new myClass();
@@ -101,12 +101,20 @@ console.dir(myClass);
         </tr><tr>
                 <td><b>02</b></td>
                 <td><pre lang="javascript">
-myClass.prototype.name = "Arwen";
-
-console.log("------");
-
+function myClass()
+{
+    //this.name = "Gandalf";
+}
+<br>
+myClass.prototype.name = "Arwen"
+<br>
+var ChildOne = new myClass();
+var ChildTwo = new myClass();
+<br>
+ChildTwo.name = "Bilbo";
+<br>
 console.log(ChildOne);
-console.dir(ChildOne);
+console.log(ChildTwo);
 console.dir(myClass);
                     </pre>  
                 <td>STILL IN WORK! Placeholder!!! <img src="https://github.com/Incrementis/Javascript-prototype-and-instance-/blob/master/wiki_images/Figure1.png">
