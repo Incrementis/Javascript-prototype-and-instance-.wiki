@@ -64,8 +64,17 @@ console.log(ChildOne.Property);
 console.log(ChildTwo.Property);
 ```
 
-🥇 TODO: Complete and revise table content - STILL IN WORK!
-🥇 TODO: General description of table
+In the following table, there should be shown two ways of passing properties to an instance.
+
+The following explanation should also work for passing method to instances.
+
+_**Table Structure Explanation:**_
+
+* The first column describes the identification number of an example.
+
+* The second column describes an example code.
+
+* The third column describes with the help of images how the code behaves within the debugger tool`s console.
 
 
 
@@ -126,8 +135,12 @@ console.dir(myClass);
         </tr>
 </table>
 
-🥇01 - Description: TODO
-🥇02 - Description: TODO
+_**01 - Description:**_ 
+🥇TODO
+
+_**02 - Description:**_ 
+🥇TODO
+
 
 ## Relations
 
