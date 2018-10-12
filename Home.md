@@ -95,9 +95,11 @@ console.log(ChildOne);
 console.log(ChildTwo);
 console.dir(myClass);
                     </pre>  
-                <td>STILL IN WORK! Placeholder!!! <img src="https://github.com/Incrementis/Javascript-prototype-and-instance-/blob/master/wiki_images/Figure1.png">
+                <td>
+<img src="https://github.com/Incrementis/Javascript-prototype-and-instance-/blob/master/wiki_images/Figure2.png">
+<img src="https://github.com/Incrementis/Javascript-prototype-and-instance-/blob/master/wiki_images/Figure3.png">
                 </td>
-                <td>STILL IN WORK! //----CONCLUSION: name from myClass is inherited, but as an own property</td>
+                <td>STILL IN WORK! //----CONCLUSION:</td>
         </tr><tr>
                 <td><b>02</b></td>
                 <td><pre lang="javascript">
@@ -117,9 +119,11 @@ console.log(ChildOne);
 console.log(ChildTwo);
 console.dir(myClass);
                     </pre>  
-                <td>STILL IN WORK! Placeholder!!! <img src="https://github.com/Incrementis/Javascript-prototype-and-instance-/blob/master/wiki_images/Figure1.png">
+                <td>
+<img src="https://github.com/Incrementis/Javascript-prototype-and-instance-/blob/master/wiki_images/Figure4.png">
+<img src="https://github.com/Incrementis/Javascript-prototype-and-instance-/blob/master/wiki_images/Figure5.png">
                 </td>
-                <td>STILL IN WORK! //----CONCLUSION: Written within prototype while in example above written in constructor??!</td>
+                <td>STILL IN WORK! //----CONCLUSION: constructor??!</td>
         </tr>
 </table>
 
