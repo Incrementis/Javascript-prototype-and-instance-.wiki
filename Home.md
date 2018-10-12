@@ -74,7 +74,6 @@ console.log(ChildTwo.Property);
                 <th>Nr</th>
                 <th>Code</th>
                 <th>Console</th>
-                <th>Description</th>
         </tr>
         <tr>
                 <td><b>01</b></td>
@@ -97,9 +96,9 @@ console.dir(myClass);
                     </pre>  
                 <td>
 <img src="https://github.com/Incrementis/Javascript-prototype-and-instance-/blob/master/wiki_images/Figure2.png">
+<br>
 <img src="https://github.com/Incrementis/Javascript-prototype-and-instance-/blob/master/wiki_images/Figure3.png">
                 </td>
-                <td>STILL IN WORK! //----CONCLUSION:</td>
         </tr><tr>
                 <td><b>02</b></td>
                 <td><pre lang="javascript">
@@ -121,9 +120,9 @@ console.dir(myClass);
                     </pre>  
                 <td>
 <img src="https://github.com/Incrementis/Javascript-prototype-and-instance-/blob/master/wiki_images/Figure4.png">
+<br>
 <img src="https://github.com/Incrementis/Javascript-prototype-and-instance-/blob/master/wiki_images/Figure5.png">
                 </td>
-                <td>STILL IN WORK! //----CONCLUSION: constructor??!</td>
         </tr>
 </table>
 
