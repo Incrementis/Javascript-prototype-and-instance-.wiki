@@ -65,7 +65,7 @@ console.log(ChildTwo.Property);
 ```
 
 🥇 TODO: Complete and revise table content - STILL IN WORK!
-
+🥇 TODO: General description of table
 
 
 
@@ -126,8 +126,8 @@ console.dir(myClass);
         </tr>
 </table>
 
-01 - Description: TODO
-02 - Description: TODO
+🥇01 - Description: TODO
+🥇02 - Description: TODO
 
 ## Relations
 
