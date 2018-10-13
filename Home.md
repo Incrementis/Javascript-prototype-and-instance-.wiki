@@ -162,6 +162,14 @@ The user interaction part could look like the content as seen below by starting 
 
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-prototype-and-instance-/blob/master/wiki_images/Figure1.png)
 
-* 🥇 TODO: Description
+* The checkboxes "_Name, Haircolor and Size_" should be needed to define what kind of attribute the child should have.
+
+* 🅱️ utton "_MAKE_" should create an instance Child which randomly generated attributes should be seen beneath the header "_Explanation_".
+
+* After making a "_Child_", the checkbox "_Walk_" and the button "_Talk(tell real name)_" should be visible. 
+
+* "_Walk_" should be a "_Child_" only attribute and should have no connection to its "_Parents_".
+
+* 🅱️ utton "_Talk(tell real name)_" should show the context attribute _**Name**_ of the "_Child_". The name shown in area "_Explanation_" should be the "_Parents_" name.
 
 The colored areas are just for a better readability in the wiki and are not part of the content. To use the project just download the files and execute "**index.html**". Note that all files(folder "**wiki_images**" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
