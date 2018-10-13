@@ -66,7 +66,7 @@ console.log(ChildTwo.Property);
 
 In the following table, there should be shown two ways of passing propertie(s) to an instance.
 
-The following explanation should also work for passing method(s) to instances.
+The following explanation should also work for passed method(s) to instances.
 
 _**Table Structure Explanation:**_
 
