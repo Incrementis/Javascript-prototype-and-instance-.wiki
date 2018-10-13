@@ -138,22 +138,21 @@ console.dir(myClass);
 _**01 - Description:**_ 
 * ❗️ The first version uses the keyword [_**this**_](https://github.com/Incrementis/Javascript-a-little-bit-about-this-/wiki) within _**myClass**_ to allow an inheritable property "_name_".
 * Two instances are created (_**ChildOne**_ and _**ChildTwo**_).
-* In the column _Console_ the blue letter **A** represents _**ChildOne**_, **B** represents _**ChildTwo**_ and **C** represents the function _**myClass**_.
+* In the column "_Console_" the blue letter **A** represents _**ChildOne**_, **B** represents _**ChildTwo**_ and **C** represents the function _**myClass**_.
 * The two instances inherit the property "_name_" from _**myClass**_. That is why _**ChildOne**_ has the string value "_Gandalf_".
-* ChildTwo has the string value "_Bilbo_", because its property "name" is changed afterwards.
+* ChildTwo has the string value "_Bilbo_", because its property "_name_" is changed afterwards.
 * ❗️ **C** shows that _**myClass**_ has no defined "_name_" property within "_prototype:{constructor: f}_". This should mean that there is no parent property which could be accessed.
  
 
 _**02 - Description:**_ 
 * ❗️ The second version uses the keyword _**prototype**_ outside _**myClass**_ to allow an inheritable property "_name_".
 * Two instances are created (_**ChildOne**_ and _**ChildTwo**_).
-* In the column _Console_ the blue letter **A** represents _**ChildOne**_, **B** represents _**ChildTwo**_ and **C** represents the function _**myClass**_.
+* In the column "_Console_" the blue letter **A** represents _**ChildOne**_, **B** represents _**ChildTwo**_ and **C** represents the function _**myClass**_.
 * ❗️ In this case _**ChildOne**_ has no independent property "_name_", but instead it uses the property "_name_" of _**myClass**_. This can be seen in **C** under "_prototype: {name:"Arwen", constructor: f}_". By outputing _**ChildOne.name**_ the value should be _**Arwen**_.
-* ❗️ _**ChildTwo**_ has an own property "_name_" with the string value "_Bilbo_" and should have access to the property "_name_" of _**myClass**_ which.
+* ❗️ _**ChildTwo**_ has an own property "_name_" with the string value "_Bilbo_" and should have access to the property "_name_" of _**myClass**_. If e.g. direct property "_name_" should be deleted then _**ChildTwo**_ property "_name_" would have the value "_Arwen_".
 
 
-_**Conclusion:**_ 
-
+:closed_book: It seems that an instance would always look for properties and methods first in its own context. And if it doesn´t find it there, it would search for it in its prototype. 
 
 ## Relations
 
