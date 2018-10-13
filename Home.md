@@ -152,18 +152,16 @@ _**02 - Description:**_
 * ❗️ _**ChildTwo**_ has an own property "_name_" with the string value "_Bilbo_" and should have access to the property "_name_" of _**myClass**_. If e.g. direct property "_name_" should be deleted then _**ChildTwo**_ property "_name_" would have the value "_Arwen_".
 
 
-:closed_book: It seems that an instance would always look for properties and methods first in its own context. And if it doesn´t find it there, it would search for it in its prototype. 
-
-## Relations
-
-|Nr|Code|Console|Grafic|
-|:-|----|-------|-----:|
-|01|----|-------|------|
-|02|----|-------|------|
-|03|----|-------|------|
-|--|----|-------|------|
+:closed_book: It seems that an instance would always look for properties and methods first in its own context. And if it doesn´t find it there, it would search for it in its prototype until it reaches the global Object.
+If it doesn´t find it there either then the property should be _**undefined**_.
 
 
 ## Content
 
-STILL IN WORK!
+The user interaction part could look like the content as seen below by starting "**index.html**" in a web browser and interacting with its features.
+
+![ERROR: No image found!](https://github.com/Incrementis/Javascript-prototype-and-instance-/blob/master/wiki_images/Figure1.png)
+
+* 🥇 TODO: Description
+
+The colored areas are just for a better readability in the wiki and are not part of the content. To use the project just download the files and execute "**index.html**". Note that all files(folder "**wiki_images**" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
